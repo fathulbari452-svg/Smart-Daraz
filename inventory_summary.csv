@@ -1,0 +1,157 @@
+Product ID,Product Name,Product Category,Branch,City,Unit Cost,Selling Price,Available Stock,Reorder Level,Inventory Value,Stock Status
+P301,Face Wash,Beauty,Lahore Gulberg,Lahore,350.0,649.0,66,15,23100.0,In Stock
+P201,Men's Cotton Shirt,Clothing,Karachi Clifton,Karachi,1300.0,2499.0,59,15,76700.0,In Stock
+P102,Power Bank 10000mAh,Electronics,Rawalpindi Saddar,Rawalpindi,1800.0,2799.0,5,20,9000.0,Low Stock
+P505,Phone Cover,Accessories,Karachi Clifton,Karachi,200.0,499.0,116,15,23200.0,In Stock
+P304,Perfume 100ml,Beauty,Rawalpindi Saddar,Rawalpindi,1800.0,3299.0,81,10,145800.0,In Stock
+P403,Green Tea 100 bags,Grocery,Multan Cantt,Multan,520.0,749.0,56,25,29120.0,In Stock
+P403,Green Tea 100 bags,Grocery,Karachi Clifton,Karachi,520.0,749.0,31,15,16120.0,In Stock
+P106,LED Desk Lamp,Electronics,Multan Cantt,Multan,1400.0,2299.0,10,15,14000.0,Low Stock
+P301,Face Wash,Beauty,Islamabad F-7,Islamabad,350.0,649.0,127,25,44450.0,In Stock
+P404,Honey 500g,Grocery,Karachi Clifton,Karachi,900.0,1299.0,64,20,57600.0,In Stock
+P204,Hoodie,Clothing,Faisalabad D-Ground,Faisalabad,1700.0,2999.0,132,25,224400.0,In Stock
+P201,Men's Cotton Shirt,Clothing,Lahore Gulberg,Lahore,1300.0,2499.0,120,25,156000.0,In Stock
+P105,USB-C Charger 25W,Electronics,Islamabad F-7,Islamabad,900.0,1499.0,90,15,81000.0,In Stock
+P303,Hair Serum,Beauty,Faisalabad D-Ground,Faisalabad,600.0,1099.0,3,10,1800.0,Low Stock
+P101,Wireless Earbuds,Electronics,Rawalpindi Saddar,Rawalpindi,2200.0,3499.0,37,15,81400.0,In Stock
+P401,Basmati Rice 5kg,Grocery,Faisalabad D-Ground,Faisalabad,1450.0,1799.0,93,15,134850.0,In Stock
+P105,USB-C Charger 25W,Electronics,Multan Cantt,Multan,900.0,1499.0,50,15,45000.0,In Stock
+P402,Cooking Oil 5L,Grocery,Karachi Clifton,Karachi,2400.0,2849.0,43,25,103200.0,In Stock
+P304,Perfume 100ml,Beauty,Faisalabad D-Ground,Faisalabad,1800.0,3299.0,148,25,266400.0,In Stock
+P504,Wrist Watch,Accessories,Karachi Clifton,Karachi,2300.0,3999.0,98,15,225400.0,In Stock
+P401,Basmati Rice 5kg,Grocery,Karachi Clifton,Karachi,1450.0,1799.0,105,15,152250.0,In Stock
+P301,Face Wash,Beauty,Rawalpindi Saddar,Rawalpindi,350.0,649.0,59,15,20650.0,In Stock
+P102,Power Bank 10000mAh,Electronics,Karachi Clifton,Karachi,1800.0,2799.0,88,25,158400.0,In Stock
+P403,Green Tea 100 bags,Grocery,Rawalpindi Saddar,Rawalpindi,520.0,749.0,10,25,5200.0,Low Stock
+P203,Denim Jeans,Clothing,Karachi Clifton,Karachi,1900.0,3299.0,40,25,76000.0,In Stock
+P501,Leather Wallet,Accessories,Islamabad F-7,Islamabad,750.0,1499.0,3,10,2250.0,Low Stock
+P102,Power Bank 10000mAh,Electronics,Islamabad F-7,Islamabad,1800.0,2799.0,145,25,261000.0,In Stock
+P402,Cooking Oil 5L,Grocery,Rawalpindi Saddar,Rawalpindi,2400.0,2849.0,51,25,122400.0,In Stock
+P401,Basmati Rice 5kg,Grocery,Lahore Gulberg,Lahore,1450.0,1799.0,92,15,133400.0,In Stock
+P505,Phone Cover,Accessories,Islamabad F-7,Islamabad,200.0,499.0,64,25,12800.0,In Stock
+P101,Wireless Earbuds,Electronics,Multan Cantt,Multan,2200.0,3499.0,129,20,283800.0,In Stock
+P203,Denim Jeans,Clothing,Faisalabad D-Ground,Faisalabad,1900.0,3299.0,70,15,133000.0,In Stock
+P104,Bluetooth Speaker,Electronics,Faisalabad D-Ground,Faisalabad,3100.0,4799.0,82,10,254200.0,In Stock
+P102,Power Bank 10000mAh,Electronics,Multan Cantt,Multan,1800.0,2799.0,74,15,133200.0,In Stock
+P304,Perfume 100ml,Beauty,Lahore Gulberg,Lahore,1800.0,3299.0,121,20,217800.0,In Stock
+P405,Dry Fruit Mix 1kg,Grocery,Karachi Clifton,Karachi,2600.0,3499.0,95,20,247000.0,In Stock
+P205,Kids T-Shirt,Clothing,Faisalabad D-Ground,Faisalabad,550.0,999.0,54,20,29700.0,In Stock
+P105,USB-C Charger 25W,Electronics,Lahore Gulberg,Lahore,900.0,1499.0,55,25,49500.0,In Stock
+P102,Power Bank 10000mAh,Electronics,Faisalabad D-Ground,Faisalabad,1800.0,2799.0,117,20,210600.0,In Stock
+P503,Backpack,Accessories,Karachi Clifton,Karachi,1600.0,2899.0,43,10,68800.0,In Stock
+P202,Women's Lawn Suit,Clothing,Multan Cantt,Multan,2600.0,4499.0,53,25,137800.0,In Stock
+P401,Basmati Rice 5kg,Grocery,Islamabad F-7,Islamabad,1450.0,1799.0,4,25,5800.0,Low Stock
+P101,Wireless Earbuds,Electronics,Karachi Clifton,Karachi,2200.0,3499.0,114,15,250800.0,In Stock
+P103,Smart Watch,Electronics,Karachi Clifton,Karachi,4500.0,6999.0,82,25,369000.0,In Stock
+P106,LED Desk Lamp,Electronics,Lahore Gulberg,Lahore,1400.0,2299.0,49,25,68600.0,In Stock
+P105,USB-C Charger 25W,Electronics,Karachi Clifton,Karachi,900.0,1499.0,67,10,60300.0,In Stock
+P305,Lipstick,Beauty,Multan Cantt,Multan,450.0,899.0,146,15,65700.0,In Stock
+P405,Dry Fruit Mix 1kg,Grocery,Rawalpindi Saddar,Rawalpindi,2600.0,3499.0,68,25,176800.0,In Stock
+P201,Men's Cotton Shirt,Clothing,Islamabad F-7,Islamabad,1300.0,2499.0,10,25,13000.0,Low Stock
+P301,Face Wash,Beauty,Multan Cantt,Multan,350.0,649.0,101,20,35350.0,In Stock
+P104,Bluetooth Speaker,Electronics,Islamabad F-7,Islamabad,3100.0,4799.0,129,10,399900.0,In Stock
+P104,Bluetooth Speaker,Electronics,Karachi Clifton,Karachi,3100.0,4799.0,98,25,303800.0,In Stock
+P502,Sunglasses,Accessories,Rawalpindi Saddar,Rawalpindi,900.0,1799.0,67,15,60300.0,In Stock
+P106,LED Desk Lamp,Electronics,Rawalpindi Saddar,Rawalpindi,1400.0,2299.0,3,10,4200.0,Low Stock
+P403,Green Tea 100 bags,Grocery,Islamabad F-7,Islamabad,520.0,749.0,85,25,44200.0,In Stock
+P104,Bluetooth Speaker,Electronics,Lahore Gulberg,Lahore,3100.0,4799.0,100,15,310000.0,In Stock
+P202,Women's Lawn Suit,Clothing,Islamabad F-7,Islamabad,2600.0,4499.0,55,15,143000.0,In Stock
+P501,Leather Wallet,Accessories,Multan Cantt,Multan,750.0,1499.0,123,15,92250.0,In Stock
+P204,Hoodie,Clothing,Rawalpindi Saddar,Rawalpindi,1700.0,2999.0,0,25,0.0,Out of Stock
+P502,Sunglasses,Accessories,Karachi Clifton,Karachi,900.0,1799.0,121,15,108900.0,In Stock
+P305,Lipstick,Beauty,Karachi Clifton,Karachi,450.0,899.0,41,10,18450.0,In Stock
+P103,Smart Watch,Electronics,Rawalpindi Saddar,Rawalpindi,4500.0,6999.0,39,25,175500.0,In Stock
+P202,Women's Lawn Suit,Clothing,Karachi Clifton,Karachi,2600.0,4499.0,124,25,322400.0,In Stock
+P401,Basmati Rice 5kg,Grocery,Rawalpindi Saddar,Rawalpindi,1450.0,1799.0,74,10,107300.0,In Stock
+P305,Lipstick,Beauty,Faisalabad D-Ground,Faisalabad,450.0,899.0,114,25,51300.0,In Stock
+P205,Kids T-Shirt,Clothing,Karachi Clifton,Karachi,550.0,999.0,31,20,17050.0,In Stock
+P502,Sunglasses,Accessories,Lahore Gulberg,Lahore,900.0,1799.0,141,15,126900.0,In Stock
+P203,Denim Jeans,Clothing,Lahore Gulberg,Lahore,1900.0,3299.0,0,25,0.0,Out of Stock
+P205,Kids T-Shirt,Clothing,Islamabad F-7,Islamabad,550.0,999.0,144,25,79200.0,In Stock
+P302,Sunscreen SPF 50,Beauty,Lahore Gulberg,Lahore,700.0,1199.0,22,25,15400.0,Low Stock
+P106,LED Desk Lamp,Electronics,Islamabad F-7,Islamabad,1400.0,2299.0,115,10,161000.0,In Stock
+P205,Kids T-Shirt,Clothing,Lahore Gulberg,Lahore,550.0,999.0,148,10,81400.0,In Stock
+P203,Denim Jeans,Clothing,Multan Cantt,Multan,1900.0,3299.0,129,15,245100.0,In Stock
+P403,Green Tea 100 bags,Grocery,Lahore Gulberg,Lahore,520.0,749.0,40,10,20800.0,In Stock
+P503,Backpack,Accessories,Lahore Gulberg,Lahore,1600.0,2899.0,11,20,17600.0,Low Stock
+P101,Wireless Earbuds,Electronics,Islamabad F-7,Islamabad,2200.0,3499.0,87,15,191400.0,In Stock
+P102,Power Bank 10000mAh,Electronics,Lahore Gulberg,Lahore,1800.0,2799.0,38,10,68400.0,In Stock
+P302,Sunscreen SPF 50,Beauty,Rawalpindi Saddar,Rawalpindi,700.0,1199.0,60,25,42000.0,In Stock
+P405,Dry Fruit Mix 1kg,Grocery,Multan Cantt,Multan,2600.0,3499.0,92,10,239200.0,In Stock
+P503,Backpack,Accessories,Multan Cantt,Multan,1600.0,2899.0,124,25,198400.0,In Stock
+P405,Dry Fruit Mix 1kg,Grocery,Faisalabad D-Ground,Faisalabad,2600.0,3499.0,89,10,231400.0,In Stock
+P304,Perfume 100ml,Beauty,Islamabad F-7,Islamabad,1800.0,3299.0,27,15,48600.0,In Stock
+P303,Hair Serum,Beauty,Karachi Clifton,Karachi,600.0,1099.0,29,20,17400.0,In Stock
+P402,Cooking Oil 5L,Grocery,Lahore Gulberg,Lahore,2400.0,2849.0,91,10,218400.0,In Stock
+P202,Women's Lawn Suit,Clothing,Faisalabad D-Ground,Faisalabad,2600.0,4499.0,122,20,317200.0,In Stock
+P201,Men's Cotton Shirt,Clothing,Rawalpindi Saddar,Rawalpindi,1300.0,2499.0,97,25,126100.0,In Stock
+P205,Kids T-Shirt,Clothing,Rawalpindi Saddar,Rawalpindi,550.0,999.0,36,25,19800.0,In Stock
+P205,Kids T-Shirt,Clothing,Multan Cantt,Multan,550.0,999.0,114,15,62700.0,In Stock
+P302,Sunscreen SPF 50,Beauty,Karachi Clifton,Karachi,700.0,1199.0,74,10,51800.0,In Stock
+P303,Hair Serum,Beauty,Lahore Gulberg,Lahore,600.0,1099.0,107,25,64200.0,In Stock
+P203,Denim Jeans,Clothing,Islamabad F-7,Islamabad,1900.0,3299.0,35,25,66500.0,In Stock
+P505,Phone Cover,Accessories,Lahore Gulberg,Lahore,200.0,499.0,145,20,29000.0,In Stock
+P302,Sunscreen SPF 50,Beauty,Faisalabad D-Ground,Faisalabad,700.0,1199.0,8,10,5600.0,Low Stock
+P101,Wireless Earbuds,Electronics,Lahore Gulberg,Lahore,2200.0,3499.0,40,10,88000.0,In Stock
+P502,Sunglasses,Accessories,Islamabad F-7,Islamabad,900.0,1799.0,137,20,123300.0,In Stock
+P106,LED Desk Lamp,Electronics,Faisalabad D-Ground,Faisalabad,1400.0,2299.0,44,20,61600.0,In Stock
+P103,Smart Watch,Electronics,Lahore Gulberg,Lahore,4500.0,6999.0,78,15,351000.0,In Stock
+P505,Phone Cover,Accessories,Faisalabad D-Ground,Faisalabad,200.0,499.0,0,10,0.0,Out of Stock
+P304,Perfume 100ml,Beauty,Multan Cantt,Multan,1800.0,3299.0,88,10,158400.0,In Stock
+P404,Honey 500g,Grocery,Multan Cantt,Multan,900.0,1299.0,35,25,31500.0,In Stock
+P501,Leather Wallet,Accessories,Rawalpindi Saddar,Rawalpindi,750.0,0.1499,130,25,97500.0,In Stock
+P305,Lipstick,Beauty,Islamabad F-7,Islamabad,450.0,899.0,68,25,30600.0,In Stock
+P301,Face Wash,Beauty,Karachi Clifton,Karachi,350.0,649.0,80,25,28000.0,In Stock
+P503,Backpack,Accessories,Rawalpindi Saddar,Rawalpindi,1600.0,2899.0,149,25,238400.0,In Stock
+P501,Leather Wallet,Accessories,Faisalabad D-Ground,Faisalabad,750.0,1499.0,39,15,29250.0,In Stock
+P404,Honey 500g,Grocery,Islamabad F-7,Islamabad,900.0,1299.0,22,15,19800.0,In Stock
+P101,Wireless Earbuds,Electronics,Faisalabad D-Ground,Faisalabad,2200.0,3499.0,21,25,46200.0,Low Stock
+P503,Backpack,Accessories,Faisalabad D-Ground,Faisalabad,1600.0,2899.0,19,25,30400.0,Low Stock
+P202,Women's Lawn Suit,Clothing,Rawalpindi Saddar,Rawalpindi,2600.0,4499.0,3,25,7800.0,Low Stock
+P103,Smart Watch,Electronics,Islamabad F-7,Islamabad,4500.0,6999.0,62,15,279000.0,In Stock
+P302,Sunscreen SPF 50,Beauty,Islamabad F-7,Islamabad,700.0,1199.0,42,20,29400.0,In Stock
+P304,Perfume 100ml,Beauty,Karachi Clifton,Karachi,1800.0,3299.0,136,25,244800.0,In Stock
+P505,Phone Cover,Accessories,Rawalpindi Saddar,Rawalpindi,200.0,499.0,126,25,25200.0,In Stock
+P405,Dry Fruit Mix 1kg,Grocery,Lahore Gulberg,Lahore,2600.0,3499.0,43,25,111800.0,In Stock
+P404,Honey 500g,Grocery,Rawalpindi Saddar,Rawalpindi,900.0,1299.0,96,10,86400.0,In Stock
+P104,Bluetooth Speaker,Electronics,Multan Cantt,Multan,3100.0,4799.0,87,10,269700.0,In Stock
+P501,Leather Wallet,Accessories,Karachi Clifton,Karachi,750.0,1499.0,45,20,33750.0,In Stock
+P106,LED Desk Lamp,Electronics,Karachi Clifton,Karachi,1400.0,2299.0,0,20,0.0,Out of Stock
+P105,USB-C Charger 25W,Electronics,Rawalpindi Saddar,Rawalpindi,900.0,1499.0,90,20,81000.0,In Stock
+P505,Phone Cover,Accessories,Multan Cantt,Multan,200.0,499.0,0,10,0.0,Out of Stock
+P403,Green Tea 100 bags,Grocery,Faisalabad D-Ground,Faisalabad,520.0,749.0,75,10,39000.0,In Stock
+P402,Cooking Oil 5L,Grocery,Islamabad F-7,Islamabad,2400.0,2849.0,77,20,184800.0,In Stock
+P504,Wrist Watch,Accessories,Lahore Gulberg,Lahore,2300.0,3999.0,136,25,312800.0,In Stock
+P305,Lipstick,Beauty,Lahore Gulberg,Lahore,450.0,899.0,128,10,57600.0,In Stock
+P202,Women's Lawn Suit,Clothing,Lahore Gulberg,Lahore,2600.0,4499.0,125,15,325000.0,In Stock
+P404,Honey 500g,Grocery,Lahore Gulberg,Lahore,900.0,1299.0,52,15,46800.0,In Stock
+P105,USB-C Charger 25W,Electronics,Faisalabad D-Ground,Faisalabad,900.0,1499.0,145,20,130500.0,In Stock
+P302,Sunscreen SPF 50,Beauty,Multan Cantt,Multan,700.0,1199.0,37,15,25900.0,In Stock
+P501,Leather Wallet,Accessories,Lahore Gulberg,Lahore,750.0,1499.0,88,25,66000.0,In Stock
+P402,Cooking Oil 5L,Grocery,Multan Cantt,Multan,2400.0,2849.0,72,10,172800.0,In Stock
+P201,Men's Cotton Shirt,Clothing,Multan Cantt,Multan,1300.0,2499.0,53,10,68900.0,In Stock
+P103,Smart Watch,Electronics,Multan Cantt,Multan,4500.0,6999.0,4,25,18000.0,Low Stock
+P204,Hoodie,Clothing,Lahore Gulberg,Lahore,1700.0,2999.0,32,15,54400.0,In Stock
+P404,Honey 500g,Grocery,Faisalabad D-Ground,Faisalabad,900.0,1299.0,53,10,47700.0,In Stock
+P104,Bluetooth Speaker,Electronics,Rawalpindi Saddar,Rawalpindi,3100.0,4799.0,0,10,0.0,Out of Stock
+P504,Wrist Watch,Accessories,Islamabad F-7,Islamabad,2300.0,3999.0,24,25,55200.0,Low Stock
+P203,Denim Jeans,Clothing,Rawalpindi Saddar,Rawalpindi,1900.0,3299.0,104,20,197600.0,In Stock
+P401,Basmati Rice 5kg,Grocery,Multan Cantt,Multan,1450.0,1799.0,91,15,131950.0,In Stock
+P405,Dry Fruit Mix 1kg,Grocery,Islamabad F-7,Islamabad,2600.0,3499.0,14,25,36400.0,Low Stock
+P201,Men's Cotton Shirt,Clothing,Faisalabad D-Ground,Faisalabad,1300.0,2499.0,115,25,149500.0,In Stock
+P502,Sunglasses,Accessories,Multan Cantt,Multan,900.0,1799.0,65,20,58500.0,In Stock
+P402,Cooking Oil 5L,Grocery,Faisalabad D-Ground,Faisalabad,2400.0,2849.0,86,15,206400.0,In Stock
+P303,Hair Serum,Beauty,Multan Cantt,Multan,600.0,1099.0,88,15,52800.0,In Stock
+P204,Hoodie,Clothing,Islamabad F-7,Islamabad,1700.0,2999.0,87,25,147900.0,In Stock
+P305,Lipstick,Beauty,Rawalpindi Saddar,Rawalpindi,450.0,899.0,126,25,56700.0,In Stock
+P503,Backpack,Accessories,Islamabad F-7,Islamabad,1600.0,2899.0,105,15,168000.0,In Stock
+P502,Sunglasses,Accessories,Faisalabad D-Ground,Faisalabad,900.0,1799.0,0,10,0.0,Out of Stock
+P303,Hair Serum,Beauty,Rawalpindi Saddar,Rawalpindi,600.0,1099.0,58,20,34800.0,In Stock
+P504,Wrist Watch,Accessories,Rawalpindi Saddar,Rawalpindi,2300.0,3999.0,63,25,144900.0,In Stock
+P103,Smart Watch,Electronics,Faisalabad D-Ground,Faisalabad,4500.0,6999.0,25,25,112500.0,Low Stock
+P504,Wrist Watch,Accessories,Multan Cantt,Multan,2300.0,3999.0,0,10,0.0,Out of Stock
+P303,Hair Serum,Beauty,Islamabad F-7,Islamabad,600.0,1099.0,101,10,60600.0,In Stock
+P204,Hoodie,Clothing,Multan Cantt,Multan,1700.0,2999.0,2,15,3400.0,Low Stock
+P204,Hoodie,Clothing,Karachi Clifton,Karachi,1700.0,2999.0,150,10,255000.0,In Stock
+P301,Face Wash,Beauty,Faisalabad D-Ground,Faisalabad,350.0,649.0,140,25,49000.0,In Stock
+P504,Wrist Watch,Accessories,Faisalabad D-Ground,Faisalabad,2300.0,3999.0,129,15,296700.0,In Stock
